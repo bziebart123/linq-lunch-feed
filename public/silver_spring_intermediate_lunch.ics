@@ -6,224 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Silver Spring Intermediate Lunch
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:e50cde697a141c00@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-SUMMARY:🍴 Stuffed Crust Cheese Pizza
-DESCRIPTION:Hot Lunch: Stuffed Crust Cheese Pizza (contains Milk\, Soy\, 
- Wheat)\nFruit: Applesauce Cup\nVegetable: Fresh Carrots\nExtra: Sugar Co
- okie\nBistro Box: Cereal (contains Milk)\nSides contain: Egg\, Milk\, So
- y\, Wheat\nAllergen info comes from the district and can change. Confirm
-  with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:7e14971fdc45dd91@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:🍴 Chicken Sandwich Sliders w/ Chick-fil-A Sauce
-DESCRIPTION:Hot Lunch: Chicken Sandwich Sliders w/ Chick-fil-A Sauce (con
- tains Egg\, Sesame Seeds\, Soy\, Wheat)\nFruit: Apple Slices\nVegetable:
-  Waffle Fries\nExtra: Vanilla Ice Cream Cup\nBistro Box: Soft Pretzel (c
- ontains Milk\, Wheat)\nSides contain: Milk\, Wheat\nAllergen info comes 
- from the district and can change. Confirm with the school before relying
-  on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4d413edbc4fb50d9@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-SUMMARY:🍴 French Toast Sticks w/ Egg Omelet-Cheese
-DESCRIPTION:Hot Lunch: French Toast Sticks w/ Egg Omelet-Cheese (contains
-  Egg\, Milk\, Soy\, Wheat)\nFruit: Blueberries\nVegetable: Paradise Punc
- h (Tall)\nBistro Box: Protein Pack (contains Egg\, Milk\, Sesame Seeds\,
-  Soy\, Wheat)\nAllergen info comes from the district and can change. Con
- firm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9a065a9b4703f9a4@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:🍴 Buttered Noodles w/ Grilled Chicken Strips
-DESCRIPTION:Hot Lunch: Buttered Noodles w/ Grilled Chicken Strips (contai
- ns Egg\, Milk\, Soy\, Wheat)\nFruit: Orange Slices\nVegetable: Broccoli\
- nBistro Box: Pizza Kit (contains Milk\, Soy\, Wheat)\nAllergen info come
- s from the district and can change. Confirm with the school before relyi
- ng on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4ac58cf488d08db0@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:🍴 Taco Quesadilla Bites (Beef)
-DESCRIPTION:Hot Lunch: Taco Quesadilla Bites (Beef) (contains Milk\, Soy\
- , Wheat)\nFruit: Banana\nVegetable: Black Beans\nBistro Box: Bagel w/ Cr
- eam Cheese (contains Milk\, Wheat)\nAllergen info comes from the distric
- t and can change. Confirm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a076c737769b6eae@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:🍴 Papa Murphy's Cheese Pizza
-DESCRIPTION:Hot Lunch: Papa Murphy's Cheese Pizza (contains Milk\, Soy\, 
- Wheat)\nFruit: Apple\nVegetable: Baked Beans\nBistro Box: Cereal (contai
- ns Milk)\nAllergen info comes from the district and can change. Confirm 
- with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b2392b25aa19f7b3@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:🍴 Mini Corn Dogs
-DESCRIPTION:Hot Lunch: Mini Corn Dogs (contains Egg\, Milk\, Soy\, Wheat)
- \nFruit: Orange Slices\nVegetable: Sweet Potato Fries\nBistro Box: Nacho
- s (contains Milk)\nAllergen info comes from the district and can change.
-  Confirm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:a4f1111ba25ef29a@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:🍴 Mozzarella Dippers w/ Marinara Cup
-DESCRIPTION:Hot Lunch: Mozzarella Dippers w/ Marinara Cup (contains Milk\
- , Soy\, Wheat)\nFruit: Banana\nVegetable: Fresh Carrots\nExtra: Chocolat
- e Pudding Cup\nBistro Box: Fruit and Yogurt Parfait (contains Egg\, Milk
- \, Soy\, Wheat)\nSides contain: Milk\nAllergen info comes from the distr
- ict and can change. Confirm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:99b31a131b094156@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:🍴 Chicken Nuggets w/ Mac & Cheese
-DESCRIPTION:Hot Lunch: Chicken Nuggets w/ Mac & Cheese (Halal\; contains 
- Egg\, Milk\, Soy\, Wheat)\nFruit: Apple Juice\nVegetable: Broccoli\nBist
- ro Box: Cracker Stacker (contains Milk\, Soy\, Wheat)\nAllergen info com
- es from the district and can change. Confirm with the school before rely
- ing on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1a5d6ae0c7f3736d@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:🍴 Cheeseburger
-DESCRIPTION:Hot Lunch: Cheeseburger (contains Milk\, Sesame Seeds\, Soy\,
-  Wheat)\nFruit: Apple Slices\nVegetable: Tator Tots\nBistro Box: Uncrust
- able SunButter & Jelly (contains Milk\, Soy\, Wheat)\nSides contain: Soy
- \nAllergen info comes from the district and can change. Confirm with the
-  school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:44c99af01cd03480@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:🍴 Domino's Pizza Slice (Cheese)
-DESCRIPTION:Hot Lunch: Domino's Pizza Slice (Cheese) (contains Milk\, Soy
- \, Wheat)\nFruit: Applesauce Cup\nVegetable: Carrot Coins\nBistro Box: G
- o Bananas (contains Egg\, Milk\, Soy\, Wheat)\nAllergen info comes from 
- the district and can change. Confirm with the school before relying on i
- t.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:4bd1ad873157cd17@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:🍴 Walking Taco
-DESCRIPTION:Hot Lunch: Walking Taco (contains Milk)\nFruit: Banana\nVeget
- able: Black Beans\nBistro Box: Rainbow Nachos (contains Egg\, Milk\, Soy
- \, Wheat)\nAllergen info comes from the district and can change. Confirm
-  with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:78f5ef553952459e@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:🍴 Crispy Chicken Sandwich
-DESCRIPTION:Hot Lunch: Crispy Chicken Sandwich (Halal\; contains Milk\, S
- esame Seeds\, Soy\, Wheat)\nFruit: Orange Slices\nVegetable: Garden Sala
- d\nBistro Box: Croissant (contains Egg\, Milk\, Soy\, Wheat)\nAllergen i
- nfo comes from the district and can change. Confirm with the school befo
- re relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:f22d5208023f2989@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:🍴 Pancakes (2) w/ Mini Chocolate Chips\, Sausage Links (2)
-DESCRIPTION:Hot Lunch: Pancakes (2) w/ Mini Chocolate Chips\, Sausage Lin
- ks (2) (contains Egg\, Milk\, Soy\, Wheat)\nFruit: Mixed Berry Blend\nVe
- getable: Paradise Punch (Tall)\nExtra: Syrup\nBistro Box: Pizza Kit (con
- tains Milk\, Soy\, Wheat)\nAllergen info comes from the district and can
-  change. Confirm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fb7d156020d144d2@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🍴 Sandwich\, Grilled Cheese
-DESCRIPTION:Hot Lunch: Sandwich\, Grilled Cheese (contains Milk\, Soy\, W
- heat)\nFruit: Blueberries\nVegetable: French Fries\nBistro Box: Bagel w/
-  Cream Cheese (contains Milk\, Wheat)\nAllergen info comes from the dist
- rict and can change. Confirm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:1507a34518d64559@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:🍴 Stuffed Crust Cheese Pizza
-DESCRIPTION:Hot Lunch: Stuffed Crust Cheese Pizza (contains Milk\, Soy\, 
- Wheat)\nFruit: Apple Juice\nVegetable: Broccoli\nBistro Box: Cereal (con
- tains Milk)\nAllergen info comes from the district and can change. Confi
- rm with the school before relying on it.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:8b82b80cbc0b7442@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:🍴 Turkey (Double B's) w/ Mashed Potatoes\, Cornbread
-DESCRIPTION:Hot Lunch: Turkey (Double B's) w/ Mashed Potatoes\, Cornbread
-  (contains Egg\, Milk\, Soy\, Wheat)\nFruit: Apple Slices\nBistro Box: B
- agel w/ Cream Cheese (contains Milk\, Wheat)\nAllergen info comes from t
- he district and can change. Confirm with the school before relying on it
- .
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2675115b3ecb417d@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:🍴 Boneless Chicken Wings w/ Dinner Roll
@@ -235,7 +19,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:408d776a8552c30e@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:🍴 Scrambled Eggs w/ Turkey Bacon\, Blueberry Muffin
@@ -248,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3a568026161df26@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:🍴 Seasoned Chicken Alfredo Pasta
@@ -260,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be6fb1799fb8cf62@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:🍴 Mozzarella Dippers w/ Marinara Cup
@@ -273,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff3a96dd52f28f3@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:🍴 Papa Murphy's Cheese Pizza
@@ -285,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:39e005c304970914@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🍴 Corn Dog on a Stick (Chicken)
@@ -298,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819dda989b1eb956@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🍴 Sweet and Sour Chicken w/ Vegetable Fried Rice
@@ -312,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a0959976b0c1207@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🍴 Chicken Nuggets w/ Mac & Cheese
@@ -325,7 +109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85a05bb410bff545@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🍴 Cheeseburger
@@ -338,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba6059c4bfd98c7f@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:🍴 Domino's Pizza Slice (Cheese)
@@ -351,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f2d90d2cb8b7a4ad@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🍴 Walking Taco
@@ -363,7 +147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e924c87615db1c53@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:🍴 Pancakes (2) w/ Mini Chocolate Chips\, Sausage Links (2)
@@ -376,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f97607b77f6fedf9@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍴 Chicken Sandwich Sliders w/ Chick-fil-A Sauce
@@ -390,7 +174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ca7809b3dbfcd384@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍴 Sandwich\, Grilled Cheese
@@ -403,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c1c78b0e84bd2ae6@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🍴 Four Cheese Pizza Slice: Big Daddy's
@@ -415,7 +199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cb06d4107a498657@linqconnect-menu.local
-DTSTAMP:20261129T150010Z
+DTSTAMP:20261206T150005Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🍴 Crispy Chicken Sandwich
